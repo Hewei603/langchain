@@ -231,7 +231,7 @@ if __name__ == "__main__":
         "extended-test": set(),
         "codspeed": set(),
     }
-    docs_edited = False
+
 
     if len(files) >= 300:
         # max diff length is 300 files - there are likely files missing
@@ -312,11 +312,6 @@ if __name__ == "__main__":
                 f"Unknown lib: {file}. check_diff.py likely needs "
                 "an update for this new library!"
             )
-        elif file in [
-            "pyproject.toml",
-            "uv.lock",
-        ]:  # root uv files
-            docs_edited = True
 
     dependents = dependents_graph()
 
